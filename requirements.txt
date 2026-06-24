@@ -1,0 +1,6 @@
+eurostat
+pandas
+matplotlib
+seaborn
+plotly
+jupyter
